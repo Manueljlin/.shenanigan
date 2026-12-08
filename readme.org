@@ -1,0 +1,34 @@
+* my shenanigan config
+
+
+** how to use?
+#+begin_src sh
+git clone https://github.com/Manueljlin/.shenanigan.git ~/.config/shenanigan
+#+end_src
+
+
+** what does it have?
+right now only basic editor config
+
+in the future it'll have ux prototypes driving porporina
+
+
+** what's shenanigan?
+shenanigan is an emacs-y wrapper around differents bits and bobs:
+
+
+*** porporina (fork of fuchsia gfx)
+porporina is the graphics and io layer
+
+- wide gamut and hdr
+- better font rendering and shadows
+- deleted tests lmao
+
+there's very cool stuff in it
+
+
+*** scopes (fork)
+a really cool programming language
+
+- fork uses cranelift as backend
+- adds optional fuel mechanism
