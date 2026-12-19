@@ -5,10 +5,10 @@ style.set-font! editor "PragmataPro Mono Liga"
 
 
 cmd.define! editor "ruler"
-    "Draw vertical ruler in given column number."
+    "Draw vertical ruler in given column number"
     fn (e)
         let n ok? =
-            ui.ask-number e "Ruler at column: "
+            ui.ask-number e "Ruler at column"
 
         if ok?
             let b = ((e @ 0) . live)
