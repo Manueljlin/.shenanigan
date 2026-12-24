@@ -23,3 +23,5 @@ cmd.define! editor "ruler"
 
 lang.define-grammar! editor "/home/manueljlin/.config/shenanigan/grammars" "bend2" "Bend2" "*.bend" "#"
 
+
+load-file "simple-vi.sc"
