@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "tree-sitter-bend2": "tree-sitter-bend2"
+      }
+    },
+    "tree-sitter-bend2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1789685253,
+        "narHash": "sha256-A8eeratcAiejgeQdPvzpyuqi1sO3LeW/GpgZWW8RKTU=",
+        "owner": "nicolas-abril",
+        "repo": "tree-sitter-bend2",
+        "rev": "def3000feae44b0c51fabff9683b03870d28eece",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nicolas-abril",
+        "repo": "tree-sitter-bend2",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

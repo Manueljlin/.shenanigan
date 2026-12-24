@@ -6,6 +6,12 @@
 git clone https://github.com/Manueljlin/.shenanigan.git ~/.config/shenanigan
 #+end_src
 
+in case you need to build grammars:
+#+begin_src sh
+nix flake update && nix build .#grammars -o grammars
+#+end_src
+
+
 
 ** what does it have?
 right now only basic editor config

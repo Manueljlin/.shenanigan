@@ -20,3 +20,6 @@ cmd.define! editor "ruler"
                   so we compensate by adding 1
                 setting.set! e b "ruler" (ui.digits (n + 1))
         ;
+
+lang.define-grammar! editor "/home/manueljlin/.config/shenanigan/grammars" "bend2" "Bend2" "*.bend" "#"
+
